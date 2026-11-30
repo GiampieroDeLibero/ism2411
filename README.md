@@ -19,3 +19,25 @@ From the repository folder, run a module's script with Python 3, for example:
 ```
 python3 week07/functions.py
 ```
+
+## Reflection
+
+**1. My commit messages**
+
+```
+Initial commit
+add .gitignore for Python and OS files
+Add reusable pricing functions for tax and discounts
+Revise README with course and module details
+add lab 8 reflection to README
+```
+
+Each commit does one thing, and the message says what it was. Someone reading the history can tell what changed and when without opening the files. It also shows that I set up the repo first (the .gitignore) before adding my own code.
+
+**2. How versioned history changes how I edit a working script**
+
+Since every working version is saved, I'm less afraid to try changes on a script that already works. If an edit breaks something, I can compare it to the last commit or go back to it instead of trying to remember what I changed. That makes me commit small, working steps rather than making many changes at once.
+
+**3. A machine-specific .gitignore entry**
+
+`.DS_Store` is a hidden file that macOS creates in every folder to remember how Finder displays it. It has nothing to do with my code and would differ on every computer, so tracking it would only add noise to the repository.
