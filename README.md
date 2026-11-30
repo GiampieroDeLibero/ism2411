@@ -11,6 +11,7 @@ This repository holds my coursework for ISM2411. Each module has its own folder 
 ## Modules
 
 - `week07/` — Module 7: reusable pricing functions (`calculate_tax`, `apply_discount`, `final_price`)
+- `week10/` — Module 10: inventory list manager using lists and tuples (`inventory.py`)
 
 ## How to run
 
@@ -18,6 +19,7 @@ From the repository folder, run a module's script with Python 3, for example:
 
 ```
 python3 week07/functions.py
+python3 week10/inventory.py
 ```
 
 ## Reflection
